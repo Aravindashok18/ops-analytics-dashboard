@@ -1,0 +1,18 @@
+{
+  "totalRecords": 2700,
+  "runs": 30,
+  "baseline": {
+    "mean": 6.152029199999999,
+    "median": 5.589167,
+    "min": 4.376,
+    "max": 10.602333
+  },
+  "optimized": {
+    "mean": 0.2169207333333333,
+    "median": 0.207875,
+    "min": 0.181583,
+    "max": 0.306667
+  },
+  "pctReduction": 96.4739970133215,
+  "note": "Measures MongoDB query execution time only (indexed+paginated vs unindexed+unpaginated), not full browser page load."
+}
